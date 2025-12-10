@@ -1,0 +1,158 @@
+.page {
+  padding: 24px;
+}
+
+.page-header h2 {
+  margin: 0;
+  font-size: 1.8rem;
+  color: #1e2c3c;
+}
+
+.page-header p {
+  margin: 6px 0 16px;
+  color: #576276;
+}
+
+.search-bar {
+  margin-bottom: 20px;
+}
+
+.search-bar input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #d7dce3;
+  font-size: 1rem;
+}
+
+.favorites {
+  margin-bottom: 16px;
+  background: #f8fafc;
+  border: 1px solid #e1e7ef;
+  border-radius: 8px;
+  padding: 12px 14px;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.chip {
+  background: #e8f1ff;
+  color: #1e4f9c;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.cards {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 18px 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+}
+
+.card h3 {
+  margin: 0;
+  color: #1f2a44;
+}
+
+.meta {
+  display: flex;
+  gap: 10px;
+  color: #6c778a;
+  font-size: 0.95rem;
+  margin-top: 4px;
+}
+
+.category {
+  font-weight: 700;
+  color: #1e73be;
+}
+
+.status {
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+}
+
+.status.acceptee {
+  background: #e6f8ec;
+  color: #1f7a3e;
+}
+
+.status.refusee {
+  background: #fde8e8;
+  color: #b42318;
+}
+
+.status.en_attente {
+  background: #fff4e5;
+  color: #9a5a07;
+}
+
+.description {
+  margin: 10px 0 14px;
+  color: #3c4555;
+  line-height: 1.5;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 14px;
+  cursor: pointer;
+  font-weight: 700;
+  color: #fff;
+  transition: transform 0.1s ease, box-shadow 0.2s ease;
+}
+
+.btn.like {
+  background: #1d4ed8;
+}
+
+.btn.favorite {
+  background: #0f766e;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 700px) {
+  .card-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+

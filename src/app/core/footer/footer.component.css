@@ -1,0 +1,17 @@
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+  background: #f1f4f8;
+  color: #45505e;
+  font-size: 0.95rem;
+  border-top: 1px solid #e2e6eb;
+  margin-top: 32px;
+}
+
+.credits {
+  font-weight: 600;
+  color: #1e2c3c;
+}
+

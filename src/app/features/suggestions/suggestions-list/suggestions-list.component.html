@@ -1,0 +1,18 @@
+<div class="list-header">
+  <h2>Suggestions (lazy module)</h2>
+  <p>Sélectionnez une suggestion pour voir le détail.</p>
+</div>
+
+<div class="list">
+  <div class="item" *ngFor="let suggestion of suggestions">
+    <div>
+      <h3>{{ suggestion.title }}</h3>
+      <div class="meta">
+        <span class="category">{{ suggestion.category }}</span>
+        <span class="status">{{ suggestion.status }}</span>
+      </div>
+    </div>
+    <button type="button" (click)="goToDetails(suggestion.id)">Détails</button>
+  </div>
+</div>
+

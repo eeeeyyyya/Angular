@@ -1,0 +1,32 @@
+.details {
+  padding: 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+.meta {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  color: #475569;
+}
+
+.description {
+  margin: 12px 0 20px;
+}
+
+button {
+  border: none;
+  padding: 10px 14px;
+  background: #0f766e;
+  color: #ffffff;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+

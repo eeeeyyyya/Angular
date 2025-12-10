@@ -1,0 +1,16 @@
+<div *ngIf="suggestion; else notFound" class="details">
+  <h2>{{ suggestion.title }}</h2>
+  <p class="meta">
+    <span>Catégorie : {{ suggestion.category }}</span>
+    <span>Date : {{ suggestion.date | date: 'dd MMM yyyy' }}</span>
+    <span>Statut : {{ suggestion.status }}</span>
+  </p>
+  <p class="description">{{ suggestion.description }}</p>
+  <button type="button" (click)="backToList()">Retour à la liste</button>
+</div>
+
+<ng-template #notFound>
+  <p>Suggestion introuvable.</p>
+  <button type="button" (click)="backToList()">Retour</button>
+</ng-template>
+

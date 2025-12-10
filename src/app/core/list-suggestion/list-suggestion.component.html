@@ -1,0 +1,59 @@
+<section class="page">
+  <div class="page-header">
+    <h2>Liste des suggestions</h2>
+    <p>Filtrer, liker et ajouter vos idées favorites.</p>
+  </div>
+
+  <div class="search-bar">
+    <input
+      type="text"
+      [(ngModel)]="search"
+      placeholder="Rechercher par titre ou catégorie"
+      aria-label="Recherche de suggestion"
+    />
+  </div>
+
+  <div class="favorites" *ngIf="favorites.length">
+    <h4>Favoris</h4>
+    <div class="chips">
+      <span class="chip" *ngFor="let fav of favorites">
+        {{ fav.title }} — {{ fav.category }}
+      </span>
+    </div>
+  </div>
+
+  <div class="cards">
+    <article class="card" *ngFor="let suggestion of filteredSuggestions">
+      <div class="card-header">
+        <div>
+          <h3>{{ suggestion.title }}</h3>
+          <div class="meta">
+            <span class="category">{{ suggestion.category }}</span>
+            <span class="date">{{ suggestion.date | date: 'dd MMM yyyy' }}</span>
+          </div>
+        </div>
+        <span class="status" [ngClass]="suggestion.status">
+          {{
+            suggestion.status === 'acceptee'
+              ? 'ACCEPTÉE'
+              : suggestion.status === 'refusee'
+              ? 'REFUSÉE'
+              : 'EN ATTENTE'
+          }}
+        </span>
+      </div>
+
+      <p class="description">{{ suggestion.description }}</p>
+
+      <div class="actions" *ngIf="suggestion.status !== 'refusee'">
+        <button type="button" class="btn like" (click)="like(suggestion)">
+          👍 Like ({{ suggestion.likes }})
+        </button>
+        <button type="button" class="btn favorite" (click)="addToFavorites(suggestion)">
+          ★ Ajouter aux favoris
+        </button>
+      </div>
+    </article>
+  </div>
+</section>
+

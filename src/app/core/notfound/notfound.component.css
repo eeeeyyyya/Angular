@@ -1,0 +1,24 @@
+.notfound {
+  padding: 48px;
+  text-align: center;
+  background: #fff1f2;
+  border: 1px solid #fecdd3;
+  border-radius: 12px;
+  color: #9f1239;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  background: #be123c;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
